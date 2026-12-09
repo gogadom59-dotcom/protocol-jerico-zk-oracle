@@ -1,0 +1,6 @@
+[package]
+name = "jerico_zk_oracle"
+type = "bin"
+authors = ["Protocolo Jerico v2.3.1"]
+
+[dependencies]
